@@ -1,0 +1,13 @@
+{
+    "name": "CrowdCannon.LunaStandIn",
+    "references": [],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": ["!LUNA_PLUGIN_INSTALLED"],
+    "versionDefines": [{ "name": "uk.lunalabs.luna", "expression": "1.0.0", "define": "LUNA_PLUGIN_INSTALLED" }, { "name": "com.unity.playworks.upp", "expression": "1.0.0", "define": "LUNA_PLUGIN_INSTALLED" }],
+    "noEngineReferences": false
+}
